@@ -146,8 +146,8 @@ Os clusters adicionados pela interface ficam guardados em `clusters/<nome>.yaml`
 ## Executar
 
 ```bash
-git clone https://github.com/MartimRibeir0/tl2.git
-cd tl2
+git clone https://github.com/MartimRibeir0/KubeManager.git
+cd KubeManager
 dotnet run
 ```
 
